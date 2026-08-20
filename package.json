@@ -1,0 +1,11 @@
+{
+  "name": "plantcare",
+  "version": "1.0.0",
+  "description": "Tracks watering schedules for houseplants and reminds when due.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "license": "MIT"
+}
